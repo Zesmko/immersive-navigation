@@ -37,7 +37,7 @@ public class BarometerItem extends Item {
             message = Text.translatable("item.immersivenavigation.barometer.not_working");
         }
 
-        user.sendMessage(Text.of(message), true);
+        user.sendMessage(message, true);
         return super.use(world, user, hand);
     }
 }

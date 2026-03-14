@@ -5,12 +5,13 @@
 	"name": "Immersive Navigation",
 	"description": "Replaces coordinates with in-game navigation tools.",
 	"authors": [
-		"EliConstructor"
+		"EliConstructor",
+		"Zesmko"
 	],
 	"contact": {
 	},
 	"license": "ARR",
-	"icon": "assets/immersive-navigation/icon.png",
+	"icon": "assets/immersivenavigation/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -32,10 +33,10 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.16.14",
-		"minecraft": "~1.21.1",
-		"java": ">=21",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
 		"fabric-api": "*",
-		"cloth-config": "15.0.140"
+		"cloth-config": "11.1.118"
 	},
 	"suggests": {
 	}
